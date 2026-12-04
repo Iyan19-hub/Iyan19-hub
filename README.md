@@ -1,53 +1,76 @@
-<div align="center">
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&amp;height=240&amp;color=0:0D1117,45:5123A8,100:087EA4&amp;text=IYAN&amp;fontSize=88&amp;fontColor=F5F7FF&amp;fontAlignY=48&amp;animation=twinkling&amp;stroke=AF8CFF&amp;strokeWidth=1" alt="IYAN" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,45:243B77,100:783CCB&amp;height=210&amp;section=header&amp;text=Iyan&amp;fontSize=76&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Software%20Engineering%20%2F%20Creative%20Production&amp;descSize=17&amp;descAlignY=58&amp;animation=fadeIn" width="100%" alt="Iyan — Software Engineering / Creative Production" />
+<h3 align="center">Software Engineering × Creative Production</h3>
 
-<a href="https://github.com/Iyan19-hub">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=23&amp;duration=3000&amp;pause=1100&amp;color=58BFFF&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=52&amp;lines=Software+Engineering+Student;Video+Editor+%26+Motion+Graphics;Live+Broadcast+Operator;Creative+Problem+Solver" width="480" alt="Software Engineering Student, Video Editor, Motion Graphics, and Live Broadcast Operator" />
-</a>
+<p align="center">
+  <img width="520" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;duration=2500&amp;pause=1300&amp;color=6DE9FF&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=46&amp;lines=Building+desktop+applications;Editing+video+and+motion+graphics;Producing+live+broadcasts" alt="Desktop applications, video editing, motion graphics, and live broadcasts" />
+</p>
 
-<a href="https://github.com/Iyan19-hub?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_Repositories-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore repositories" />
-</a>
-<a href="https://www.instagram.com/_iyannnn.19/">
-  <img src="https://img.shields.io/badge/%40__iyannnn.19-6D38B5?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram @_iyannnn.19" />
-</a>
+<p align="center">
+  <a href="https://github.com/Iyan19-hub?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-222A3B?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repositories" /></a>
+  <a href="https://www.instagram.com/_iyannnn.19/"><img src="https://img.shields.io/badge/Instagram-__iyannnn.19-662DAD?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram @_iyannnn.19" /></a>
+</p>
 
-</div>
+---
 
 ## Behind the Code & the Lens
 
-Saya mahasiswa **Software Engineering di Politeknik Astra** yang gemar merangkai baris kode sepresisi potongan *frame* video. Saya fokus membangun sistem yang fungsional dengan tampilan visual yang kuat.
+Saya mahasiswa **Software Engineering di Politeknik Astra** yang gemar merangkai baris kode sepresisi potongan *frame* video. Saya fokus pada aplikasi desktop dan pengelolaan database, sambil mengerjakan motion graphics, editing video, produksi live streaming, serta aset visual.
 
-| Software Engineering | Creative Production |
-| :--- | :--- |
-| Desktop applications dan database management | Motion graphics, video editing, produksi live streaming, dan creative assets |
+## Featured Projects
+
+### 🎟️ AstraFest · Ticket Booking System
+
+Aplikasi pemesanan tiket dengan antarmuka grafis yang dibangun menggunakan **C dan Raylib**.
+
+`Desktop Application` `C` `Raylib`
+
+### 🎥 ArtSport 2026 · Live Broadcast
+
+Peliputan langsung dan produksi siaran acara **ArtSport 2026**.
+
+`Live Reporting` `Broadcast Production`
+
+### 🎨 Digital Assets · Motion & Branding
+
+Pembuatan **motion graphics** dan aset visual untuk kebutuhan branding.
+
+`Motion Graphics` `Custom Branding Assets`
 
 ## Tech Stack & Creative Tools
 
-**Programming & Database**
+<table>
+  <tr>
+    <th width="50%" align="left">Programming &amp; Database</th>
+    <th width="50%" align="left">Creative Suite &amp; Production</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="https://skillicons.dev/icons?i=c,java,mysql,bash,html,css,git&amp;theme=dark&amp;perline=4" alt="C, Java, MySQL, Bash, HTML, CSS, dan Git" />
+      <br />
+      <sub>C · Java · MySQL · Bash · HTML · CSS · Git</sub>
+    </td>
+    <td valign="top">
+      <img src="https://skillicons.dev/icons?i=ae,pr,ps,blender&amp;theme=dark" alt="After Effects, Premiere Pro, Photoshop, dan Blender" />
+      <br />
+      <img src="https://img.shields.io/badge/Adobe_Audition-3B1580?style=flat-square" alt="Adobe Audition" />
+      <img src="https://img.shields.io/badge/OBS_Studio-262938?style=flat-square&amp;logo=obsstudio&amp;logoColor=white" alt="OBS Studio" />
+      <br />
+      <sub>After Effects · Premiere Pro · Photoshop · Blender</sub>
+    </td>
+  </tr>
+</table>
 
-<img src="https://skillicons.dev/icons?i=c,java,mysql,bash,html,css,git&amp;theme=dark" height="44" alt="C, Java, MySQL, Bash, HTML, CSS, dan Git" />
+## GitHub Activity
 
-**Creative Suite & Production**
+<p align="center">
+  <a href="https://github.com/Iyan19-hub">
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Iyan19-hub&amp;bg_color=0d1117&amp;color=beafff&amp;line=7c64ff&amp;point=6de9ff&amp;area=true&amp;area_color=5123a8&amp;hide_border=true&amp;hide_title=true" alt="Grafik kontribusi GitHub Iyan19-hub" />
+  </a>
+</p>
 
-<img src="https://skillicons.dev/icons?i=ae,pr,ps,blender&amp;theme=dark" height="44" alt="After Effects, Premiere Pro, Photoshop, dan Blender" />
-
-![Adobe Audition](https://img.shields.io/badge/Adobe_Audition-240458?style=flat-square)
-![OBS Studio](https://img.shields.io/badge/OBS_Studio-302E31?style=flat-square&amp;logo=obsstudio&amp;logoColor=white)
-
-## Project Highlights
-
-| Project | Description |
-| :--- | :--- |
-| **AstraFest** | Sistem pemesanan tiket dengan antarmuka grafis, dibuat menggunakan **C dan Raylib**. |
-| **ArtSport 2026** | Peliputan langsung dan produksi siaran acara. |
-| **Digital Assets** | Pembuatan motion graphics dan aset branding sesuai kebutuhan. |
-
-<div align="center">
-
-[**Let’s connect on Instagram**](https://www.instagram.com/_iyannnn.19/)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,45:243B77,100:783CCB&amp;height=100&amp;section=footer" width="100%" alt="" />
-
-</div>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;section=footer&amp;height=95&amp;color=0:0D1117,45:5123A8,100:087EA4" alt="" />
+</p>
